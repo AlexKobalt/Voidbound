@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "dev.alexkobalt.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+	],
+    "client": [
+      "BattleFoodMaxOutMixin",
+      "BattleFoodMaxOutMarkerMixin",
+      "BattleFoodMaxOutDisplayMixin",
+      "FoodMaxOutTooltipMixin"
+    ],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

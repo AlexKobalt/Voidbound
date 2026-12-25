@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "voidbound",
+	"version": "${version}",
+	"name": "Voidbound",
+	"description": "Soulbound addon, with stuff I like!",
+	"authors": [
+		"Alex Kobalt"
+	],
+	"contact": {
+		"homepage": "https://alexkobalt.dev"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/voidbound/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.alexkobalt.Voidbound"
+		],
+		"client": [
+			"dev.alexkobalt.client.VoidboundClient"
+		]
+	},
+	"mixins": [
+		"voidbound.mixins.json",
+		{
+			"config": "voidbound.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
